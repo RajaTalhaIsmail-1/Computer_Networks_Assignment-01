@@ -2,8 +2,11 @@
 This is a repository for Assignment 1 of CN. It has a code that built a multi-chat system.
 # Technologies Used:
 C++
+
 MinGW-w64 G++ Compiler
+
 TCP Socket Programming
+
 # Features:
 Multiple clients can connect to the server through this code. The usernames are assigned automatically to the users connecting to sever. Also the messages can be sent and received. The users can change their names using command /nick and users connected to the server can be viewed using /who. The users can disconnect using /quit. Notification appears when users join or leave.
 
